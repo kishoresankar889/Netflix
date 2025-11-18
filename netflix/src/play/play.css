@@ -1,0 +1,132 @@
+.play {
+  background-color: #141414;
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.play__back {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  width: fit-content;
+  transition: all 0.2s;
+}
+
+.play__back:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.play__container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.play__title {
+  color: #fff;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.play__video {
+  width: 100%;
+  max-height: 80vh;
+  border-radius: 4px;
+  background: #000;
+  object-fit: contain;
+}
+
+.play__video::-webkit-media-controls-panel {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.play__notFound {
+  width: 100%;
+  height: 500px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.play__info {
+  margin-top: 40px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  border-left: 4px solid #e50914;
+}
+
+.play__info h2 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.play__info p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .play {
+    padding: 15px;
+  }
+
+  .play__title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+  }
+
+  .play__video {
+    max-height: 60vh;
+  }
+
+  .play__info {
+    margin-top: 20px;
+    padding: 15px;
+  }
+
+  .play__info h2 {
+    font-size: 1.2rem;
+  }
+
+  .play__info p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .play {
+    padding: 10px;
+  }
+
+  .play__title {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+  }
+
+  .play__video {
+    max-height: 50vh;
+  }
+
+  .play__back {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+}
